@@ -1,0 +1,298 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 75px;
+    background: black;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 60px;
+
+    box-shadow: 0 4px 10px #a200ff;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    margin-right: 70px;
+    
+}
+
+.logo span {
+    color: #a200ff;
+}
+
+/* Navigation */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+/* Navigation Links */
+.nav-links a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 16px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #a200ff;
+}
+
+/* Login + Signup container */
+.auth-buttons {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Login Button */
+.login-btn {
+    text-decoration: none;
+    color: white;
+
+    padding: 10px 22px;
+
+    border: 1px solid #a200ff;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+/* Login Hover */
+.login-btn:hover {
+    background: #a200ff;
+    color: #111827;
+}
+
+/* Signup Button */
+.signup-btn {
+    text-decoration: none;
+    color: #111827;
+
+    background: #a200ff;
+
+    padding: 11px 24px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+/* Signup Hover */
+.signup-btn:hover {
+    background: white;
+    color: #111827;
+
+    transform: translateY(-2px);
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .logo {
+        margin-right: 25px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .auth-buttons {
+        gap: 8px;
+    }
+
+    .login-btn,
+    .signup-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.perfume-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10%;
+    overflow: hidden;
+}
+
+/* LEFT SIDE */
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text > span {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #a200ff;
+}
+
+.hero-text h1 {
+    font-size: 65px;
+    line-height: 1.05;
+    margin: 20px 0;
+    font-weight: 300;
+}
+
+.hero-text h1 strong {
+    color: #a200ff;
+    font-weight: 600;
+}
+
+.hero-text p {
+    max-width: 500px;
+    color: #aaaaaa;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.shop-btn {
+    background: #a200ff;
+    color: #111;
+}
+
+.shop-btn:hover {
+    background: white;
+}
+
+.learn-btn {
+    border: 1px solid #555555;
+    color: white;
+}
+
+.learn-btn:hover {
+    border-color: #a200ff;
+    color: #a200ff;
+}
+
+
+
+/* PERFUME IMAGE */
+
+.perfume-image {
+    width: 45%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.perfume-image img {
+    width: 350px;
+    max-height: 500px;
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.7));
+}
+
+/* GLOW BEHIND BOTTLE */
+
+
+
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .perfume-hero {
+        flex-direction: column;
+        padding: 50px 7%;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 45px;
+    }
+
+    .hero-text p {
+        margin: 0 auto 30px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .small-info {
+        justify-content: center;
+    }
+
+    .perfume-image {
+        width: 100%;
+        height: 450px;
+    }
+
+    .perfume-image img {
+        width: 280px;
+    }
+}

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   .sign {
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        color: #a200ff;
+        height: 100vh;
+    }
+
+    .sign h1 {
+        font-size: 50px;
+        
+    }
+
+    .sign input {
+        padding: 10px 40px;
+    }
+
+    .sign button {
+        padding: 10px 20px;
+        background-color: #a200ff;
+        color: black;
+        border-radius: 7px;
+        border: black;
+    }
+
+    .sign button:hover {
+        padding: 12px 22px;
+        background-color: white;
+        color: black;
+        border-radius: 7px;
+        border: black;
+        transition: all 0.2s ease;
+    }
+    #date{
+        padding: 10px 70px;
+    }
+</style>
+<body>
+    <div class="sign">
+    <h1>signup</h1>
+    <input type="text" id="name" placeholder="enter your name"><br><br>
+    <input class="bd" type="date" id="date" placeholder="enter your birth date"><br><br>
+    <input type="password" id="password" placeholder="enter your password"><br><br>
+    <button onclick="sign()">signup</button>
+    </div>
+
+
+    <script>
+        function sign(){
+        let name = document.getElementById("name").value;
+        let date = document.getElementById("date").value;
+        let password = document.getElementById("password").value;
+
+        if(name === "" || password === "" || date === ""){
+            alert("FILL ALL FIELD")
+            return; 
+           
+        }
+             window.location.href="main.html"
+
+
+        localStorage.setItem("name" , name)
+        localStorage.setItem("date" , date)
+        localStorage.setItem("password" , password)
+        
+        
+        
+        }
+
+    </script>
+    
+</body>
+</html>

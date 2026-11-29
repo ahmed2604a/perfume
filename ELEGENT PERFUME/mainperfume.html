@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Navbar</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+        .products {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 30px 8%;
+    flex-wrap: wrap;
+}
+.product-card {
+    width: 280px;
+    background: rgb(247, 241, 247);
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: 0.4s ease;
+}
+.product-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+.product-card img:hover {
+    width: 280px;
+    height: 290px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+.card-content {
+    padding: 22px;
+}
+
+.card-content h2 {
+    font-family: "Cinzel", serif;
+    margin: 5px 0 10px;
+    font-size: 22px;
+    color: black;
+}
+
+.card-content p {
+    color: #2e2222;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 18px 0;
+    color:black ;
+}
+
+.card-content button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: black;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-content button:hover {
+    background: #a200ff;
+    color: black;
+}
+</style>
+<body>
+
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span>ELEGENT</span>perfume
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="main.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contactus.html">Contact</a></li>
+        </ul>
+
+        <!-- Login & Signup -->
+        <div class="auth-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="signup.html" class="signup-btn">Sign Up</a>
+        </div>
+
+    </nav>
+<section class="perfume-hero">
+    
+
+    <div class="hero-text">
+        <span>✦ SIGNATURE FRAGRANCE</span>
+
+        <h1>
+            The
+            <strong>Royal Essence</strong>
+            Perfume
+        </h1>
+
+        <p>
+            A beautiful fragrance made for confidence, elegance,
+            and unforgettable moments.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="shop.html" class="learn-btn">Discover More</a>
+        </div>
+
+
+        </div>
+    </div>
+    
+    <div class="perfume-image">
+         <div class="product-card">
+        <img src="https://png.pngtree.com/png-vector/20240611/ourmid/pngtree-luxurious-perfume-bottle-mockup-exquisite-commercial-with-natural-light-and-rich-png-image_12694025.png" alt="Royal Essence">
+
+        <div class="card-content">
+            <h2>Royal Essence</h2>
+            <p>Luxury fragrance with a rich and elegant aroma.</p>
+
+            <div class="price">$47.99</div>
+
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+        
+    </div>
+
+    
+
+</section> 
+
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<style>
+    .log {
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        color: #a200ff;
+        height: 100vh;
+    }
+
+    .log h1,
+.sign h1 {
+    font-size: clamp(35px, 10vw, 50px);
+    text-align: center;
+}
+
+    .log input,
+.sign input {
+    width: min(90vw, 320px);
+    padding: 12px 15px;
+    box-sizing: border-box;
+}
+
+    .log button {
+        padding: 10px 20px;
+        background-color: #a200ff;
+        color: black;
+        border-radius: 7px;
+        border: black;
+    }
+
+    .log button:hover {
+        padding: 12px 22px;
+        background-color: white;
+        color: black;
+        border-radius: 7px;
+        border: black;
+        transition: all 0.2s ease;
+    }
+</style>
+
+<body>
+    <div class="log">
+        <h1>login</h1>
+        <input type="text" id="name" placeholder="enter your name"><br><br>
+        <input type="text" id="email" placeholder="enter your email"><br><br>
+        <input type="password" id="password" placeholder="enter your password"><br><br>
+        <button href="main.html" onclick="reg()">login</button>
+    </div>
+
+
+    <script>
+        function reg() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            if (name === "" || password === "" || email === "") {
+                alert("FILL ALL FIELD")
+                return;
+            }
+
+            window.location.href = "main.html"
+
+            localStorage.setItem("name", name)
+            localStorage.setItem("email", email)
+            localStorage.setItem("password", password)
+        }
+
+    </script>
+</body>
+
+</html>
